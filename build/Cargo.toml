@@ -1,0 +1,6 @@
+[package]
+name = "winelib-build"
+edition = "2024"
+
+[dependencies]
+rustc-hash = "2.1.2"

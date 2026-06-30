@@ -1,0 +1,6 @@
+{
+	global:
+		__wine*;
+	local:
+		*;
+};
